@@ -1,0 +1,6 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home1/alphonso/urbanvillesports.com
+    - /bin/mkdir -p $DEPLOYPATH
+    - /bin/cp -Rf dist/. $DEPLOYPATH
